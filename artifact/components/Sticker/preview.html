@@ -1,0 +1,22 @@
+<!-- @dsCard group="Elements" height=336 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Sticker: preview</title>
+<style>
+.wrap { padding: var(--space-8); display: flex; align-items: center; gap: var(--space-8); flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<div class="wrap" id="root"></div>
+<script>
+var C = window.IdeaClub, root = document.getElementById('root');
+root.append(
+  C.Sticker({ label: 'Made', em: 'for you' }),
+  C.Sticker({ label: 'Yes, we can!', fill: 'spark', tilt: 'right' }),
+  C.Sticker({ label: 'New idea', fill: 'tomato', shape: 'disc', tilt: 'big' }),
+  C.Sticker({ label: 'From idea to reality', fill: 'bubblegum', tilt: 'right', spark: true }),
+  C.Sticker({ fill: 'periwinkle', shape: 'disc', spark: true })
+);
+</script>
+</body>
+</html>

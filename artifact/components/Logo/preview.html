@@ -1,0 +1,28 @@
+<!-- @dsCard group="Brand" height=416 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Logo: preview</title>
+<style>
+.wrap { padding: var(--space-6); display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); max-width: 760px; }
+  figure { margin: 0; display: grid; gap: var(--space-2); }
+  .tile { height: 150px; border-radius: var(--radius-md); display: grid; place-items: center; }
+  .t-cream { background: var(--cream); box-shadow: inset 0 0 0 1px var(--line); }
+  .t-blue { background: var(--club-blue); box-shadow: inset 0 0 0 1px var(--line); }
+  .t-pink { background: var(--bubblegum); } .t-spark { background: var(--spark); } .t-tomato { background: var(--tomato); } .t-ink { background: var(--ink); }
+  figcaption { color: var(--text-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <figure><div class="tile t-cream" data-logo="blue" data-h="104"></div><figcaption class="tic-label">Primary · on cream</figcaption></figure>
+  <figure><div class="tile t-blue" data-logo="cream" data-h="104"></div><figcaption class="tic-label">Reversed · on club-blue</figcaption></figure>
+  <figure><div class="tile t-ink" data-logo="cream" data-h="104"></div><figcaption class="tic-label">Reversed · on ink</figcaption></figure>
+  <figure><div class="tile t-pink" data-logo="mono-blue" data-h="104"></div><figcaption class="tic-label">Mono blue · on bubblegum</figcaption></figure>
+  <figure><div class="tile t-spark" data-logo="mono-blue" data-h="104"></div><figcaption class="tic-label">Mono blue · on spark</figcaption></figure>
+  <figure><div class="tile t-tomato" data-logo="mono-cream" data-h="104"></div><figcaption class="tic-label">Mono cream · on tomato</figcaption></figure>
+</div>
+<script>
+document.querySelectorAll('[data-logo]').forEach(function (n) { n.appendChild(window.IdeaClub.Logo({ variant: n.dataset.logo, height: +n.dataset.h })); });
+</script>
+</body>
+</html>

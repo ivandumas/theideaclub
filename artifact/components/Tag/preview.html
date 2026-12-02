@@ -1,0 +1,16 @@
+<!-- @dsCard group="Elements" height=76 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Tag: preview</title>
+<style>
+.wrap { padding: var(--space-6); display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<div class="wrap" id="root"></div>
+<script>
+var C = window.IdeaClub, root = document.getElementById('root');
+root.append(C.Tag({ label: 'Personalized gifts' }), C.Tag({ label: 'Whole parties', variant: 'solid' }), C.Tag({ label: 'New', variant: 'spark', spark: true }), C.Tag({ label: 'Idea N\u00ba 014', variant: 'periwinkle' }), C.Tag({ label: 'Made to order', variant: 'bubblegum' }));
+</script>
+</body>
+</html>

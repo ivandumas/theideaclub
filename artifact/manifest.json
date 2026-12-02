@@ -1,0 +1,183 @@
+{
+  "manifestVersion": 3,
+  "name": "The Idea Club",
+  "namespace": "IdeaClub",
+  "files": [
+    "assets/Logos/README.md",
+    "components/Button/README.md",
+    "components/IdeaTicket/README.md",
+    "components/Logo/README.md",
+    "components/Pairings/README.md",
+    "components/Patterns/README.md",
+    "components/SocialPost/README.md",
+    "components/Spark/README.md",
+    "components/Sticker/README.md",
+    "components/Tag/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "fonts/DMMono-Medium.woff2",
+    "fonts/DMMono-OFL.txt",
+    "fonts/DMMono-Regular.woff2",
+    "fonts/Figtree-Italic-Variable.woff2",
+    "fonts/Figtree-OFL.txt",
+    "fonts/Figtree-Variable.woff2",
+    "fonts/Fraunces-OFL.txt",
+    "fonts/FrauncesSoft-Italic-Variable.woff2",
+    "fonts/FrauncesSoft-Variable.woff2",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Logo",
+      "group": "Brand",
+      "summary": "The logo on each approved ground, with the file to use for it."
+    },
+    {
+      "name": "Spark",
+      "group": "Brand",
+      "summary": "The four-point star from the logo, used alone as the brand's mark for \"the idea\"."
+    },
+    {
+      "name": "Button",
+      "group": "Elements",
+      "summary": "A pill-shaped call to action, in three weights."
+    },
+    {
+      "name": "Tag",
+      "group": "Elements",
+      "summary": "A small uppercase label in a pill: a category, an idea number, a status."
+    },
+    {
+      "name": "Sticker",
+      "group": "Elements",
+      "summary": "A die-cut shape with a cream border, the one shadow and a tilt: the brand's playful layer."
+    },
+    {
+      "name": "IdeaTicket",
+      "group": "Applications",
+      "summary": "The card that travels with every finished job: a ticket naming whose idea it was and what it became."
+    },
+    {
+      "name": "Pairings",
+      "group": "Brand",
+      "summary": "The text-and-ground colour combinations the brand allows, each with its contrast ratio.",
+      "page": true
+    },
+    {
+      "name": "Patterns",
+      "group": "Elements",
+      "summary": "The brand's two repeating patterns: the spark field and gingham.",
+      "page": true
+    },
+    {
+      "name": "SocialPost",
+      "group": "Applications",
+      "summary": "Three 4:5 Instagram layouts: an announcement, a carousel cover and a collage.",
+      "page": true
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "the-idea-club-logo-blue.svg",
+        "the-idea-club-logo-cream.svg",
+        "the-idea-club-logo-mono-blue.svg",
+        "the-idea-club-logo-mono-cream.svg",
+        "spark.svg",
+        "the-idea-club-logo-blue.png",
+        "the-idea-club-logo-cream.png",
+        "the-idea-club-logo-original.jpeg"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/the-idea-club-logo-blue.svg",
+          "id": "9ec9b588b8eb73c4898e62155d57f04a"
+        },
+        {
+          "path": "assets/Logos/the-idea-club-logo-cream.svg",
+          "id": "1a432c6122bb1a5d298c8f53ca837997"
+        },
+        {
+          "path": "assets/Logos/the-idea-club-logo-mono-blue.svg",
+          "id": "06a5b3a20d80cb463ac65f6e1be50f3f"
+        },
+        {
+          "path": "assets/Logos/the-idea-club-logo-mono-cream.svg",
+          "id": "5a83ca76a579ca7c76acaa8d4aae91c1"
+        },
+        {
+          "path": "assets/Logos/spark.svg",
+          "id": "693954fa1b62fe853bf1f8f466c78016"
+        },
+        {
+          "path": "assets/Logos/the-idea-club-logo-blue.png",
+          "id": "8f64510a141cfad01ee58844a4deb9db"
+        },
+        {
+          "path": "assets/Logos/the-idea-club-logo-cream.png",
+          "id": "2f9c5b1995723b7e905a161a8ea869f0"
+        },
+        {
+          "path": "assets/Logos/the-idea-club-logo-original.jpeg",
+          "id": "3ccc9a588acbf65260997044e4ed756c"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Logos/spark.svg": {
+        "store": "blob",
+        "id": "693954fa1b62fe853bf1f8f466c78016",
+        "bytes": 2891,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/the-idea-club-logo-blue.png": {
+        "store": "blob",
+        "id": "8f64510a141cfad01ee58844a4deb9db",
+        "bytes": 113228,
+        "type": "image/png"
+      },
+      "assets/Logos/the-idea-club-logo-blue.svg": {
+        "store": "blob",
+        "id": "9ec9b588b8eb73c4898e62155d57f04a",
+        "bytes": 21161,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/the-idea-club-logo-cream.png": {
+        "store": "blob",
+        "id": "2f9c5b1995723b7e905a161a8ea869f0",
+        "bytes": 113111,
+        "type": "image/png"
+      },
+      "assets/Logos/the-idea-club-logo-cream.svg": {
+        "store": "blob",
+        "id": "1a432c6122bb1a5d298c8f53ca837997",
+        "bytes": 21161,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/the-idea-club-logo-mono-blue.svg": {
+        "store": "blob",
+        "id": "06a5b3a20d80cb463ac65f6e1be50f3f",
+        "bytes": 21161,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/the-idea-club-logo-mono-cream.svg": {
+        "store": "blob",
+        "id": "5a83ca76a579ca7c76acaa8d4aae91c1",
+        "bytes": 21161,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/the-idea-club-logo-original.jpeg": {
+        "store": "blob",
+        "id": "3ccc9a588acbf65260997044e4ed756c",
+        "bytes": 74901,
+        "type": "image/jpeg"
+      }
+    },
+    "blobBytesUsed": 388775
+  }
+}

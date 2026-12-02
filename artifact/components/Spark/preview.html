@@ -1,0 +1,25 @@
+<!-- @dsCard group="Brand" height=176 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Spark: preview</title>
+<style>
+.wrap { padding: var(--space-6); display: flex; align-items: center; gap: var(--space-12); flex-wrap: wrap; }
+  .sizes { display: flex; align-items: flex-end; gap: var(--space-4); }
+  .line { margin: 0; font-family: var(--font-display); font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.01em; color: var(--brand); display: flex; align-items: center; gap: var(--space-3); }
+  .line em { font-style: italic; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span id="hero"></span>
+  <div class="sizes" id="sizes"></div>
+  <p class="line" id="line"><span>Made <em>for you</em></span></p>
+</div>
+<script>
+var C = window.IdeaClub;
+document.getElementById('hero').appendChild(C.Spark({ size: 104 }));
+[16, 24, 40, 64].forEach(function (s) { document.getElementById('sizes').appendChild(C.Spark({ size: s, tone: 'brand' })); });
+document.getElementById('line').appendChild(C.Spark({ size: 32 }));
+</script>
+</body>
+</html>

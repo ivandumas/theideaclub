@@ -1,0 +1,23 @@
+<!-- @dsCard group="Brand" height=464 page -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pairings: preview</title>
+<style>
+.wrap { padding: var(--space-6); display: grid; gap: var(--space-6); max-width: 900px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-3); }
+  .chip { height: 128px; border-radius: var(--radius-md); padding: var(--space-3); box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; box-shadow: inset 0 0 0 1px var(--line); }
+  .aa { font-family: var(--font-display); font-size: 40px; line-height: 1; font-weight: 600; }
+  h3 { margin: 0 0 var(--space-3); color: var(--text-muted); font-weight: 500; }
+  .nos { display: flex; gap: var(--space-3) var(--space-8); flex-wrap: wrap; }
+  .no { display: flex; align-items: center; gap: var(--space-1); color: var(--text-muted); }
+  .no .tic-label { margin-left: var(--space-2); }
+  .sw { width: 28px; height: 28px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section><h3 class="tic-label">Text on ground: use these</h3><div class="grid"><div class="chip" style="background:var(--cream);color:var(--club-blue)"><span class="aa">Aa</span><span class="tic-label">club-blue on cream<br>8.8:1</span></div><div class="chip" style="background:var(--club-blue);color:var(--cream)"><span class="aa">Aa</span><span class="tic-label">cream on club-blue<br>8.8:1</span></div><div class="chip" style="background:var(--cream);color:var(--ink)"><span class="aa">Aa</span><span class="tic-label">ink on cream<br>16.3:1</span></div><div class="chip" style="background:var(--spark);color:var(--ink)"><span class="aa">Aa</span><span class="tic-label">ink on spark<br>11.1:1</span></div><div class="chip" style="background:var(--spark);color:var(--club-blue)"><span class="aa">Aa</span><span class="tic-label">club-blue on spark<br>6.0:1</span></div><div class="chip" style="background:var(--club-blue);color:var(--spark)"><span class="aa">Aa</span><span class="tic-label">spark on club-blue<br>6.0:1</span></div><div class="chip" style="background:var(--bubblegum);color:var(--club-blue)"><span class="aa">Aa</span><span class="tic-label">club-blue on bubblegum<br>5.8:1</span></div><div class="chip" style="background:var(--periwinkle);color:var(--club-blue)"><span class="aa">Aa</span><span class="tic-label">club-blue on periwinkle<br>6.1:1</span></div><div class="chip" style="background:var(--tomato);color:var(--cream)"><span class="aa">Aa</span><span class="tic-label">cream on tomato<br>4.6:1</span></div><div class="chip" style="background:var(--ink);color:var(--cream)"><span class="aa">Aa</span><span class="tic-label">cream on ink<br>16.3:1</span></div></div></section>
+  <section><h3 class="tic-label">Never as text and ground</h3><div class="nos"><div class="no"><span class="sw" style="background:var(--ink)"></span><span class="sw" style="background:var(--club-blue)"></span><span class="tic-label">ink with club-blue · 1.9:1</span></div><div class="no"><span class="sw" style="background:var(--tomato)"></span><span class="sw" style="background:var(--club-blue)"></span><span class="tic-label">tomato with club-blue · 1.9:1</span></div><div class="no"><span class="sw" style="background:var(--spark)"></span><span class="sw" style="background:var(--cream)"></span><span class="tic-label">spark with cream · 1.5:1</span></div></div></section>
+</div>
+</body>
+</html>

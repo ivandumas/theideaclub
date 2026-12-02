@@ -1,0 +1,194 @@
+/* The Idea Club — generated from tokens.json */
+:root, [data-theme="cream"] {
+  --club-blue: #1b26ce; /* The brand colour, sampled from the logo. Logo ink, headlines and primary fills on cream (8.8:1). Never the ground under ink or tomato. */
+  --cream: #fdf6e3; /* The brand ground, sampled from the logo. Default background; text and logo ink on club-blue (8.8:1) and on tomato (4.6:1). */
+  --spark: #fec446; /* The star in the logo. One accent per layout: the spark, a single sticker, a highlight block. Carries ink text (11:1) or club-blue text (6:1); never text itself on cream (1.5:1). */
+  --ink: #10143f; /* Deep navy for long body copy on cream (16:1) and for text on spark, bubblegum and periwinkle. Never on club-blue (1.9:1). */
+  --tomato: #d2351b; /* The loud one: sale, date, 'new', a single sticker. Carries cream text (4.6:1). On cream grounds only; never beside club-blue as text or on a club-blue ground (1.9:1). */
+  --bubblegum: #f8b9d2; /* Soft pink tint for sticker fills, photo grounds and relief blocks. Carries ink (10.8:1) or club-blue (5.8:1) text. */
+  --periwinkle: #c5ccff; /* Light tint of the brand blue for quiet blocks, tags and gingham. Carries ink (11.3:1) or club-blue (6.1:1) text; is the muted text colour on club-blue (6.1:1). */
+  --surface: var(--cream); /* Page and post background. */
+  --surface-raised: #fffcf3; /* Cards, tickets and paper that sit on the surface. Carries text (17:1 cream theme, 7.3:1 blue theme). */
+  --surface-sunken: #f3e9cc; /* Photo placeholders, wells and inset panels. Carries text and text-muted (5.5:1 or better). */
+  --text: var(--ink); /* Body copy on surface, surface-raised and surface-sunken. */
+  --text-muted: #565a7c; /* Captions, labels and secondary copy on surface (6.2:1 cream, 6.1:1 blue), surface-raised and surface-sunken (5:1 or better). */
+  --brand: var(--club-blue); /* Headlines, outlines, control borders and primary fills on surface (8.8:1 in both themes). Flips to cream on the Club Blue theme. */
+  --on-brand: var(--cream); /* Text and icons on a brand fill (8.8:1). */
+  --accent: var(--spark); /* Spark fills in either theme: the star, the accent button, one highlight. */
+  --on-accent: var(--ink); /* Text on an accent fill (11:1). */
+  --line: #e3d7b4; /* Decorative hairlines, perforations and dividers only. Anything a person must see to use a control takes brand instead. */
+  --focus: var(--ink); /* Focus ring: 2px solid, offset 3px so it sits on the surface (16:1 on cream, 6:1 on club-blue). */
+  --shadow-sticker: 0 1px 0 rgba(16, 20, 63, 0.08), 0 10px 20px rgba(16, 20, 63, 0.16); /* The only shadow. Lifts stickers, tickets and cut-out photos off the ground, like paper on a table. */
+}
+[data-theme="blue"] {
+  --surface: var(--club-blue);
+  --surface-raised: #2a36dc;
+  --surface-sunken: #141da8;
+  --text: var(--cream);
+  --text-muted: var(--periwinkle);
+  --brand: var(--cream);
+  --on-brand: var(--club-blue);
+  --accent: var(--spark);
+  --on-accent: var(--ink);
+  --line: #4a55e6;
+  --focus: var(--spark);
+}
+:root {
+  --space-1: 4px; /* Gap between a label and its spark. */
+  --space-2: 8px; /* Gaps inside tags and between stacked labels. */
+  --space-3: 12px; /* Tag and sticker inner padding. */
+  --space-4: 16px; /* Gaps between elements in a row; minimum card padding. */
+  --space-6: 24px; /* Card and ticket padding; post margins at 1080px are four of these. */
+  --space-8: 32px; /* Gap between a headline and what follows; the gingham square. */
+  --space-12: 48px; /* Section gaps; the spark-field pitch. */
+  --space-16: 64px; /* Poster and cover margins. */
+  --space-24: 96px; /* Breathing room around a lone logo or headline. */
+  --radius-sm: 8px; /* Small photos, inputs, ticket corners. */
+  --radius-md: 16px; /* Photos, cards, gift tags. */
+  --radius-lg: 32px; /* Posts-within-posts, big colour blocks, panels. */
+  --radius-pill: 999px; /* Buttons, tags, pill stickers. The brand's default corner: when in doubt, fully round. */
+  --tilt-left: -4deg; /* Default sticker and photo rotation. */
+  --tilt-right: 3deg; /* The second sticker in a pair, so two never share an angle. */
+  --tilt-big: -8deg; /* One hero sticker per piece at most. Text blocks and logos are never tilted. */
+  --stroke-outline: 2px; /* Button and tag outlines, focus ring width. */
+  --stroke-sticker: 6px; /* The cream die-cut border around every sticker. */
+  --font-display: "Fraunces Soft", Fraunces, Georgia, serif;
+  --font-sans: Figtree, system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --text-display-xl: 600 96px/0.95 var(--font-display); /* One per piece: poster and cover headlines, the first slide of a carousel. */
+  --text-display-lg: 600 64px/1 var(--font-display); /* Post headlines, section openers, invitation titles. */
+  --text-display-md: 600 40px/1.1 var(--font-display); /* Card titles, story headlines, menu headings. */
+  --text-display-sm: 600 28px/1.2 var(--font-display); /* Sub-headlines, ticket titles, sticker words. */
+  --text-display-italic: italic 500 28px/1.2 var(--font-display); /* One or two italic words inside a headline, or a short aside. Never a whole paragraph. */
+  --text-lead: 500 20px/30px var(--font-sans); /* The sentence under a headline. */
+  --text-body: 400 16px/26px var(--font-sans); /* Paragraphs, captions over two lines, product descriptions. */
+  --text-body-sm: 400 14px/22px var(--font-sans); /* Fine print, card backs, footers. */
+  --text-button: 700 15px/20px var(--font-sans); /* Buttons and calls to action. Sentence case. */
+  --text-label: 500 12px/16px var(--font-mono); /* Tags, ticket numbers, category labels. Always uppercase, never more than one line. */
+  --text-ticket: 400 14px/20px var(--font-mono); /* Fill-in lines on tickets, gift tags and order cards: names, dates, quantities. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 96px;
+  line-height: 0.95;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variation-settings: 'opsz' 144;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variation-settings: 'opsz' 144;
+}
+.display-md {
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  font-variation-settings: 'opsz' 72;
+}
+.display-sm {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+  font-variation-settings: 'opsz' 36;
+}
+.display-italic {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-style: italic;
+  font-variation-settings: 'opsz' 36;
+}
+.lead {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-sm {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+.ticket {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Fraunces Soft";
+  src: url("fonts/FrauncesSoft-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces Soft";
+  src: url("fonts/FrauncesSoft-Italic-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Figtree";
+  src: url("fonts/Figtree-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Figtree";
+  src: url("fonts/Figtree-Italic-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("fonts/DMMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("fonts/DMMono-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
